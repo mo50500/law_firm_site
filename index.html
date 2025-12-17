@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Адвокатское бюро Вектор Права - профессиональная юридическая помощь в Москве. Корпоративные споры, недвижимость, банкротство, уголовная защита.">
+    <meta name="keywords" content="адвокат, юридические услуги, корпоративные споры, недвижимость, банкротство, уголовная защита, Москва">
+    <title>Вектор Права - Адвокатское бюро | Москва</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Georgia:wght@400;700&family=Helvetica+Neue:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=daaeb473-bf5c-4353-a48b-9226278ba7b3&lang=ru_RU" type="text/javascript"></script>
+    <script src="js/map.js" type="text/javascript"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="#" class="logo">Вектор Права</a>
+                <nav class="nav">
+                    <a href="#top" class="nav__link" data-section="home">Главная</a>
+                    <a href="#about" class="nav__link" data-section="about">О нас</a>
+                    <a href="#services" class="nav__link" data-section="services">Услуги</a>
+                    <a href="#team" class="nav__link" data-section="team">Команда</a>
+                    <a href="#contacts" class="nav__link" data-section="contacts">Контакты</a>
+                </nav>
+                <button class="btn btn--primary open-modal" data-modal="consultation">Консультация</button>
+                <button class="nav-toggle">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero__content">
+                <h1 class="hero__title">Системная защита ваших интересов</h1>
+                <p class="hero__subtitle">15 лет успешной юридической практики</p>
+                <button class="btn btn--primary btn--large open-modal" data-modal="consultation">Получить консультацию</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section__title">О нас</h2>
+            <div class="about__content">
+                <p class="about__text">
+                    Адвокатское бюро «Вектор Права» — команда из 7 специалистов с опытом от 10 лет. 
+                    Специализация: корпоративные споры, недвижимость, банкротство, уголовная защита. 
+                    200+ выигранных дел.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section section--gray">
+        <div class="container">
+            <h2 class="section__title">Услуги</h2>
+            <div class="services__grid">
+                <div class="service-card">
+                    <h3 class="service-card__title">Корпоративные споры</h3>
+                    <p class="service-card__description">Ведение в арбитражных судах</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Недвижимость и строительство</h3>
+                    <p class="service-card__description">Сопровождение сделок</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Банкротство и финансовые споры</h3>
+                    <p class="service-card__description">Защита интересов кредиторов и должников</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Уголовная защита</h3>
+                    <p class="service-card__description">Адвокат по уголовным делам</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section">
+        <div class="container">
+            <h2 class="section__title">Наша команда</h2>
+            <div class="team__grid">
+                <div class="team-member">
+                    <div class="team-member__photo">
+                        <img src="images/lawyer-1.jpg" alt="Иванов Иван Иванович">
+                    </div>
+                    <h3 class="team-member__name">Иванов Иван Иванович</h3>
+                    <p class="team-member__position">Управляющий партнёр</p>
+                    <p class="team-member__experience">Опыт: 9 лет</p>
+                </div>
+                <div class="team-member">
+                    <div class="team-member__photo">
+                        <img src="images/lawyer-2.jpg" alt="Петрова Елена Сергеевна">
+                    </div>
+                    <h3 class="team-member__name">Петрова Елена Сергеевна</h3>
+                    <p class="team-member__position">Старший юрист</p>
+                    <p class="team-member__experience">Опыт: 11 лет</p>
+                </div>
+                <div class="team-member">
+                    <div class="team-member__photo">
+                        <img src="images/lawyer-3.jpg" alt="Сидоров Алексей Викторович">
+                    </div>
+                    <h3 class="team-member__name">Сидоров Алексей Викторович</h3>
+                    <p class="team-member__position">Адвокат</p>
+                    <p class="team-member__experience">Опыт: 15 лет</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section section--gray">
+        <div class="container">
+            <h2 class="section__title">Процесс работы</h2>
+            <div class="process__steps">
+                <div class="process-step">
+                    <div class="process-step__number">1</div>
+                    <h3 class="process-step__title">Консультация</h3>
+                    <p class="process-step__description">Бесплатная первичная консультация для анализа вашей ситуации</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-step__number">2</div>
+                    <h3 class="process-step__title">Анализ ситуации</h3>
+                    <p class="process-step__description">Детальный разбор обстоятельств и документов</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-step__number">3</div>
+                    <h3 class="process-step__title">Разработка стратегии</h3>
+                    <p class="process-step__description">Составление индивидуального плана действий</p>
+                </div>
+                <div class="process-step">
+                    <div class="process-step__number">4</div>
+                    <h3 class="process-step__title">Реализация и защита</h3>
+                    <p class="process-step__description">Представительство в судах и государственных органах</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section id="contacts" class="section">
+        <div class="container">
+            <h2 class="section__title">Контакты</h2>
+            <div class="contacts__wrapper">
+                <div class="contacts__info">
+                    <div class="contact-item">
+                        <h3 class="contact-item__title">Адрес</h3>
+                        <p>Москва, ул. Тверская, 12</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 class="contact-item__title">Телефон</h3>
+                        <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 class="contact-item__title">Email</h3>
+                        <p><a href="mailto:info@vectorprava.ru">info@vectorprava.ru</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3 class="contact-item__title">График работы</h3>
+                        <p>Пн-Пт: 9:00 - 19:00</p>
+                    </div>
+                </div>
+                <div class="contacts__map">
+                    <div id="map" style="width: 100%; height: 400px;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Form Modal -->
+    <div class="modal" id="consultation-modal">
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <h2 class="modal__title">Запись на консультацию</h2>
+            <div id="consultation-form-container">
+                <form id="consultation-form" class="form">
+                    <div class="form-group">
+                        <label for="name">Ваше имя</label>
+                        <input type="text" id="name" name="name" required pattern="[А-Яа-яЁё\s-]+" 
+                               title="Пожалуйста, используйте только русские буквы, пробелы и дефисы">
+                        <div class="error-message"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Номер телефона</label>
+                        <input type="tel" id="phone" name="phone" required 
+                               placeholder="+7 (___) ___-__-__">
+                        <div class="error-message"></div>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--block">Получить консультацию</button>
+                    <p class="form__disclaimer">Нажимая на кнопку, вы даёте согласие на обработку персональных данных</p>
+                </form>
+            </div>
+            <div id="form-success" class="form-success-message" style="display: none;">
+                <div class="success-icon">✓</div>
+                <h3>Спасибо за заявку!</h3>
+                <p>Мы свяжемся с вами в ближайшее время</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__logo">Вектор Права</div>
+                <div class="footer__contacts">
+                    <p>Москва, ул. Тверская, 12</p>
+                    <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+                    <p><a href="mailto:info@vectorprava.ru">info@vectorprava.ru</a></p>
+                </div>
+                <div class="footer__hours">
+                    <p>График работы:</p>
+                    <p>Пн-Пт: 9:00 - 19:00</p>
+                </div>
+                <div class="footer__social">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">LinkedIn</a>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2025 Адвокатское бюро «Вектор Права». Все права защищены.</p>
+                <a href="#" class="footer__link">Политика конфиденциальности</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/form-validation.js"></script>
+</body>
+</html>
